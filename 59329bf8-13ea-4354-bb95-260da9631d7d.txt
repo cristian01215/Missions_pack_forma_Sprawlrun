@@ -1,0 +1,152 @@
+﻿Esta conversación se ha generado con Duck.ai (https://duck.ai) utilizando el modelo Gemma 4 31B de Google. Los chats de IA pueden mostrar información inexacta u ofensiva (consulta https://duckduckgo.com/duckai/privacy-terms para obtener más información).
+
+====================
+
+Aviso al usuario 1 de 3 - 26/12/2026, 9:56:55 a.m.:
+Como le digo a la ia que quiero crear un pack de misiones pero con buena trama y demás , además quiero que tenga todo y además que temáticas podía pedirle ? ,o mejor me enfoco en cada pack para que no que de tan genérico y le doy unos retoques o guía ?
+
+Gemma 4 31B:
+Lo ideal es que no le pidas todo el pack de una sola vez. Si le pides "un pack de misiones con buena trama y todo", la IA tenderá a darte respuestas genéricas, misiones repetitivas (estilo "ve y mata 10 lobos") y una historia superficial porque intenta cubrir demasiado terreno en una sola respuesta.
+
+La mejor estrategia es trabajar por capas, yendo de lo general a lo particular. Aquí tienes cómo estructurarlo y qué pedirle:
+
+**1. El flujo de trabajo recomendado (El método de "Capas")**
+
+En lugar de un solo prompt, divide el proceso así:
+
+*   **Capa 1: El Mundo y la Premisa.** Primero, define el contexto. Dile a la IA: *"Quiero crear un pack de misiones. Primero, ayúdame a definir el contexto: el tono (oscuro, heroico, cómico), el conflicto principal del mundo y el objetivo final del jugador. No escribas las misiones aún, solo la base narrativa"*.
+*   **Capa 2: El Mapa de Misiones (Skeletal Outline).** Una vez acordado el mundo, pide la estructura: *"Ahora crea un esquema de 5 misiones. Solo dime el nombre de la misión, el objetivo principal y cómo conecta con la siguiente. Quiero que haya giros en la trama"*.
+*   **Capa 3: Desarrollo Detallado.** Aquí es donde evitas lo genérico. Toma una misión del esquema y dile: *"Desarrollemos la Misión 1. Dame los diálogos clave, los NPCs involucrados, los obstáculos inesperados y tres posibles finales dependiendo de las decisiones del jugador"*.
+
+**2. Cómo pedirle que la trama sea "buena"**
+
+Para que la IA deje de ser genérica, debes darle restricciones y conceptos narrativos. Usa estas frases en tus prompts:
+
+*   **Evita el relleno:** *"No quiero misiones de recadero o de matar X cantidad de enemigos; quiero que cada misión mueva la trama hacia adelante"*.
+*   **Añade conflicto moral:** *"Haz que el jugador tenga que elegir entre dos opciones donde ninguna sea totalmente correcta"*.
+*   **Causa y efecto:** *"Haz que una decisión tomada en la misión 1 afecte drásticamente el resultado de la misión 4"*.
+*   **Subversión de expectativas:** *"Empieza la misión como si fuera un encargo simple, pero haz que a mitad de camino se revele que el cliente nos mintió"*.
+
+**3. Temáticas que puedes pedirle**
+
+Si no tienes una idea clara, puedes experimentar con estas temáticas para salir de lo común:
+
+*   **Intriga Política:** Espionaje, traiciones en la corte, manipulación de facciones.
+*   **Horror Psicológico:** Misiones donde el entorno cambia según el estado mental del personaje.
+*   **Supervivencia Extrema:** Misiones enfocadas en la gestión de recursos y el clima hostil.
+*   **Misterio Investigativo:** Recolectar pistas, interrogar sospechosos y deducir el culpable.
+*   **Redención:** Un personaje que cometió un error grave en el pasado y debe reparar el daño a través de las misiones.
+
+**En resumen:** Enfócate en cada misión por separado. Dale una guía clara de lo que **no** quieres (lo genérico) y oblígala a profundizar en la psicología de los personajes y las consecuencias de los actos. De esa forma, tú actúas como el director creativo y la IA como tu redactora.
+
+--------------------
+
+Aviso al usuario 2 de 3 - 26/12/2026, 10:41:55 a.m.:
+Capa 1 , podría ser una trama de aliens, donde una persona (para evitar llamarla ella o el podría usar la variante  {callsign} ya que en vez de llamarla por su genero la llamo por el nick) , va de compras osea va comprar víveres que se olvido comprar y tiene que salir de noche (además en unos dias quiere ir a un evento así que también necesita comprar cosas alli)  su prima(su relación es bastante buena ya que desde niñxs se conocen y conviven , además de que entre el esfuerzo de toda la familia compraron un terreno grande y se dividieron el terreno ) aprovechando el momento también le encarga un par de cosasn y empieza a notar cosas raras esta persona y algunos mas.
+Capa 2 : 
+Son 5 misiones 
+Inicio (empezamos nomas con rumores y demas , noticias raras y que algunos ven luces en el cielo) en una de esas el usuario tiene que pasar por un lugar no peligroso pero con poca o nula gente que viva allí y que tenga un primer contacto algo hostil a tal punto que tenga que salir corriendo dejando las compras allí luego llega a su casa perturbada y demás
+Cap 2 esa misma noche entre esta persona y su tío y prima salen a buscar lo que dejo tirada , por que el contacto con el alíen nadie se lo creyó así que , su familia piensa que fue algunos imbéciles que le gusta hacer bromas , así que el tío de pocas pulgas esta listo para ir a golpearlos , lo que encuentran es solamente las compras , el tío se decepciona pero si pisadas raras y marcas raras y vuelven nomas a casa y el tío durante el camino de vuelta se lamenta que no haya encontrado a los culpables de la broma (si aun cree que fue una broma de algún yutuber de estos) narra sus peleas que tuvo de joven en los conciertos y fiestas que nadie le paraba los pies , solamente una persona le paro en seco que es su amada esposa , literalmente como eran jóvenes y de mal carácter se agarraban 
+Pero mas tiempo pasaban juntos y mas íntimos se hicieron.
+
+Cap 3 ya empezamos fuerte pasaron unas semanas de lo que paso , el  {callsign} aun no quiere salir de noche y aun sigue metiéndose en foros y demás , descubre que hay varios mas que les paso lo mismo .
+También durante este tiempo mas gente empezó a desaparecer misteriosamente cosa que alarma a las autoridades y de manera preventiva promueve salir en grupo por las noches y demás . 
+En todo eso tanto su prima y tío y algún familiar mas van a ir de compras ya que  la gente anda media histérica y antes que suceda lo que paso con el covid y la cuarentena se stockearan (cosa curiosa lo aconsejó la tía si la esposa del tío , además de peleona es preventiva ) , durante la ida del supermercado están nerviosos y a la vuelta cuando se arma una revuelta y hay caos y gritos así que el grupo se separa y ahí tiene su correr  {callsign} 
+
+Cap 4 se encuentran en casa pero falta la prima así que tanto el tío la tía y algún familiar mas salen en busca de la prima durante el camino llama la prima y dice mas o menos donde esta , y van y la encuentran esta viva sana con algunos raspones y moretones por las caídas por la huida del súper .
+Luego una vez reunidos empiezan a volver a casa en ello ahora si aparecen los alíen eso si aparecen con forma de huevo gigantes ya que son naves , de allí salen aliens y empiezan abrir fuego , la tía lidera a  {callsign} , prima y tío y el familiar fuera del lugar , y una vez algo lejos de estas cosas la tía ordena salir corriendo del lugar (si toda la trama se hizo a pie) y vuelven sanos.
+
+Cap 5 el estado entra en estado de sitio y ordena ir todos al subsuelo mediante los accesos a los trenes subterráneos , obviamente que la gente se agolpa allí y demás , al final en medio de ese lío y demás aparecen los aliens y empiezan a matar a las personas y la gente ya directa y llanamente es una marea de gente despavorida y se mete en el subterráneo en eso la prima lamentablemente queda muy atrás y queda en frente de los aliens y es pulverizada , en todo esto una vez que mucha gente esta en el subterráneo los pocos soldados que quedaron vivos vuelan el acceso al exterior haciendo que los alien no puedan avanzar .
+Obvio que termina allí sombrío y oscuro   y un odio profundo a los aliens 
+En eso se levanta la tía que es conocida por algunos por su pasado pero también por su presente ya que ha ayudado a algunos y demás , así que la tía da un discurso sobre valentía honor venganza por nuestros caídos y invitación a ponerse de pie de lucha , y ser capacitados por los militares que quedaron vivos . una vez que termina le aplauden eso si medio a regañadientes y demás aceptan incluso algunos soldados no le gusta la idea pero ellos son pocos y tienen que tragarse el orgullo (ah y lo del discurso fue un par de horas después ya que una vez que ya no hubo gritos ni explosiones y demás , ahí fue el momento del discurso)
+
+Gemma 4 31B:
+Tienes una estructura muy sólida porque has pasado de la "idea general" a una "secuencia de eventos". Tienes el arco narrativo completo: desde la normalidad cotidiana, pasando por la negación, la tensión creciente, hasta el clímax trágico y el cierre con un propósito (venganza/resistencia).
+
+Para que esto no se sienta como una simple lista de eventos y se convierta en un **pack de misiones con profundidad**, ahora debemos entrar en la **Capa 3: El Desarrollo Detallado**. 
+
+Aquí te doy los consejos de cómo pedirle a la IA que desarrolle cada capítulo para que mantenga esa esencia humana y no se vuelva genérica, seguido de un ejemplo de cómo deberías hacer el prompt para la Misión 1.
+
+### Consejos para el desarrollo de tus misiones:
+
+1.  **Enfatiza la cotidianeidad:** Para que la tragedia del final duela, la IA debe escribir muy bien los momentos simples. Pídele que se enfoque en los detalles de las compras, las bromas entre primos y las anécdotas del tío. Cuanto más "real" se sienta la familia, más impacto tendrá la muerte de la prima.
+2.  **Maneja el suspenso (Slow Burn):** En la Misión 1 y 2, dile a la IA que los aliens **no deben verse claramente**. Deben ser sombras, sonidos, luces o sensaciones. El miedo a lo desconocido es más potente que ver al monstruo desde el principio.
+3.  **El contraste de personajes:** Pídele que resalte la dinámica: el tío impulsivo y nostálgico frente a la tía preventiva y líder. Eso crea diálogos interesantes mientras caminan.
+
+---
+
+### Ejemplo de cómo pedirle la Misión 1 (Capa 3)
+
+No le pidas las 5 misiones a la vez. Hazlo así, una por una:
+
+**Prompt sugerido para la Misión 1:**
+> "Vamos a desarrollar la **Misión 1** basándonos en la trama de aliens que definimos.
+> 
+> **Contexto:** {callsign} sale de noche a comprar víveres y cosas para un evento próximo. Es una noche aparentemente normal, pero hay rumores en redes sociales sobre luces en el cielo.
+> 
+> **Lo que necesito que escribas:**
+> 1. **Diálogos iniciales:** Una conversación corta entre {callsign} y su prima antes de salir, que muestre su buena relación y la confianza que se tienen.
+> 2. **Atmósfera:** Describe el camino hacia la tienda. Quiero que se sienta la soledad de la calle y que el jugador empiece a notar que 'algo no está bien' (silencio excesivo, perros ladrando a la nada).
+> 3. **El Encuentro:** Desarrolla la escena en el lugar despoblado. No muestres al alien claramente; usa sonidos, una silueta rápida y una sensación de peligro inminente.
+> 4. **El Clímax de la misión:** La huida desesperada. Describe la adrenalina y la frustración de tener que dejar las compras atrás.
+> 5. **Cierre:** La llegada a casa, la respiración agitada y la sensación de paranoia.
+> 
+> **Tono:** Empieza cotidiano y termina en terror puro. Evita clichés de películas de acción; quiero que se sienta como una persona común aterrada."
+
+---
+
+### ¿Qué hacer después?
+
+Una vez que la IA te entregue la Misión 1, tú haces los **"retoques o guía"** que mencionaste al principio:
+*   Si el diálogo suena muy robótico $\rightarrow$ *"Cambia el diálogo de la prima para que suene más juvenil y sarcástica"*.
+*   Si el alien apareció muy rápido $\rightarrow$ *"Haz que el encuentro sea más sutil, que {callsign} no esté seguro de si vio algo o si fue su imaginación"*.
+
+**Cuando estés satisfecho con la 1, pasas exactamente al mismo proceso con la Misión 2, y así sucesivamente.** Esto garantiza que cada misión tenga la misma calidad y detalle, evitando que la IA "corra" para terminar la historia.
+
+--------------------
+
+Aviso al usuario 3 de 3 - 26/12/2026, 10:44:27 a.m.:
+No puedo ya que la ia esta media bastante limitada en tokens y demás cosas 
+Así que podrías darme un prompt para que lo haga esto que me dices ya que la historia que te di la usare 
+Si ajustes + historia
+
+Gemma 4 31B:
+Entiendo perfectamente. Para evitar que la IA se sature, gaste tokens innecesariamente o empiece a resumir la historia para "llegar rápido al final", necesitas un **Prompt Maestro de Configuración**.
+
+Este prompt sirve para "programar" a la IA. Le das todas las reglas y la historia de una vez, pero le prohíbes escribir las misiones hasta que tú se lo pidas una por una. Así, la IA guarda la trama en su memoria de contexto y solo gasta tokens en la misión que estás trabajando en ese momento.
+
+Copia y pega lo siguiente en el chat donde vayas a crear las misiones:
+
+***
+
+**PROMPT MAESTRO DE CONFIGURACIÓN**
+
+"Actúa como un Diseñador Narrativo experto en videojuegos y escritura de guiones. Vamos a crear un pack de 5 misiones basadas en una trama de invasión alienígena. 
+
+**REGLA DE ORO:** No escribas las misiones ahora. Solo confirma que has leído y comprendido toda la información. Solo desarrollarás una misión cuando yo te diga: 'Desarrolla Misión [Número]'.
+
+**SISTEMA DE PERSONAJES:**
+- Protagonista: Se le llamará siempre como **{callsign}** (sin género definido).
+- Familia: Prima (relación muy cercana, conviven y comparten terreno), Tío (mal carácter, nostálgico de sus peleas de joven, cree que todo es una broma), Tía (preventiva, fuerte, líder nata y con un pasado respetado).
+
+**TRAMA GENERAL:**
+- Misión 1: {callsign} sale de noche por víveres y cosas para un evento. Encuentro hostil y breve en zona despoblada. Huida dejando las compras.
+- Misión 2: Salida nocturna con Tío y Prima para recuperar las compras. El tío no cree en aliens y cuenta anécdotas de su juventud y su relación con la tía. Encuentran marcas raras.
+- Misión 3: Semanas después. Desapariciones masivas y pánico social. Salida grupal al súper para stockearse (idea de la tía). Caos en el regreso, el grupo se separa y {callsign} debe huir.
+- Misión 4: Búsqueda de la prima desaparecida. La encuentran herida. Ataque masivo de naves-huevo. La tía lidera la evacuación a pie hacia casa.
+- Misión 5: Estado de sitio. Huida masiva al subterráneo. Masacre alienígena en la entrada; la prima es pulverizada. Cierre sombrío: los militares sellan la entrada y la tía da un discurso de honor, venganza y resistencia para capacitar a los sobrevivientes.
+
+**DIRECTRICES DE ESCRITURA (Para cuando desarrollemos las misiones):**
+1. **Cero Genéricos:** Prohibido usar misiones de 'recadero'. Cada acción debe mover la trama.
+2. **Enfoque Humano:** Prioriza los vínculos familiares, los diálogos naturales y la cotidianidad antes del horror.
+3. **Tensión Progresiva:** El terror debe empezar sutil (luces, sonidos) y escalar hasta el horror visceral del final.
+4. **Estructura de cada entrega:** Cuando te pida una misión, deberás entregar: Diálogos clave $\rightarrow$ Descripción de atmósfera $\rightarrow$ Eventos principales $\rightarrow$ Clímax de la misión $\rightarrow$ Consecuencia narrativa.
+
+¿Has comprendido la trama y las reglas? Si es así, responde únicamente: 'Configuración completada. Estoy listo para desarrollar la Misión 1 cuando me lo indiques'."
+
+***
+
+### Por qué este prompt funciona:
+1.  **Control de Tokens:** Al prohibirle que escriba todo de golpe, obligas a la IA a centrar toda su potencia de procesamiento en una sola misión a la vez.
+2.  **Consistencia:** Al dejarle el resumen de las 5 misiones al principio, la IA no olvidará que la prima debe morir al final o que el tío es peleón; mantendrá la coherencia.
+3.  **Calidad:** Le estás dando el "estándar de calidad" (los puntos de la directriz de escritura) antes de empezar, por lo que no tendrás que corregir lo mismo en cada misión.
