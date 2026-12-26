@@ -1,0 +1,470 @@
+{
+  "id": "luces_en_el_paraje",
+  "title": "LUCES EN EL PARAJE",
+  "tagline": "Cinco salidas nocturnas. Una familia intentando volver a casa.",
+  "author": "Historia original: cristian01215. Estructura y desarrollo: OpenAI.",
+  "language": "es",
+  "voices": {
+    "CALLSIGN": { "gender": "neutral", "colour": "cyan" },
+    "PRIMA": { "gender": "female", "colour": "amber" },
+    "TIO": { "gender": "male", "pitch": "low", "colour": "green" },
+    "TIA": { "gender": "female", "pitch": "low", "colour": "magenta" },
+    "FAMILIAR": { "gender": "neutral", "colour": "ink" },
+    "RADIO": { "gender": "neutral", "colour": "dim" }
+  },
+  "signals": {
+    "reminder": [
+      { "from": "RADIO", "text": "La salida sigue pendiente. En las noticias vuelven a hablar de luces en el cielo." },
+      { "from": "PRIMA", "text": "Si todavía te preocupa lo de aquella noche, no tienes que fingir que no pasó." }
+    ],
+    "ambient": [
+      { "from": "RADIO", "text": "Las autoridades piden evitar desplazamientos nocturnos innecesarios y mantenerse informados." },
+      { "from": "RADIO", "text": "Otra localidad reporta desapariciones. No se han confirmado conexiones entre los casos." }
+    ],
+    "debrief": {
+      "met": [{ "from": "TIA", "text": "Hoy diste un paso más. Que no se pierda de vista lo que nos trajo hasta aquí." }],
+      "missed": [{ "from": "PRIMA", "text": "No todo sale como se planea. Descansa y vuelve cuando puedas." }],
+      "idle": [{ "from": "RADIO", "text": "La noche sigue ahí. La familia también." }]
+    }
+  },
+  "missions": [
+    {
+      "id": "lep01",
+      "order": 1,
+      "codename": "LUZ LEJANA",
+      "title": "Lo que quedó en la carretera",
+      "location": "Camino del Molino",
+      "objective": "Volver a casa después de una salida nocturna que se convierte en una huida.",
+      "brief": "Faltan víveres en casa y el evento familiar de dentro de unos días requiere algunas compras más. Tu prima, con quien compartes terreno y una relación de toda la vida, te encarga un par de cosas. La radio habla de luces extrañas, pero nadie parece demasiado preocupado. Sal a completar las compras y regresa a casa.",
+      "debrief": "Llegaste a casa sin las compras y sin una explicación que los demás estén dispuestos a creer. Tu prima te escucha; el resto piensa que alguien te gastó una broma.",
+      "suggestedGoal": { "type": "time", "value": 1800 },
+      "codex": [
+        { "id": "cdx_luces", "title": "Luces reportadas", "category": "RUMORES", "body": "En distintas zonas, varias personas describen puntos luminosos que se mueven contra el viento. Las autoridades todavía no relacionan los reportes." },
+        { "id": "cdx_encargo", "title": "La lista de la prima", "category": "FAMILIA", "body": "La lista mezcla cosas prácticas para la casa con un encargo pequeño para el evento. Es una costumbre entre quienes crecieron compartiendo el mismo terreno." },
+        { "id": "cdx_camino", "title": "Camino del Molino", "category": "LUGARES", "body": "El camino es conocido por sus campos y depósitos vacíos. De noche, el tramo habitado queda lejos y el silencio hace que cualquier ruido parezca cercano." }
+      ],
+      "beats": [
+        {
+          "id": "lep01_b1",
+          "headline": "RUMOR DE FONDO",
+          "at": { "fraction": 0.0 },
+          "unlocksCodex": "cdx_luces",
+          "lines": [
+            { "speaker": "RADIO", "text": "Varios vecinos reportan luces inusuales. No hay indicios de peligro, según las autoridades." },
+            { "speaker": "PRIMA", "text": "Te mandé la lista. Y no te olvides de lo que hace falta para el evento." },
+            { "speaker": "CALLSIGN", "text": "Lo tengo. Voy y vuelvo." }
+          ]
+        },
+        {
+          "id": "lep01_b2",
+          "headline": "UN TRAMO VACÍO",
+          "at": { "fraction": 0.28 },
+          "lines": [
+            { "speaker": "CALLSIGN", "text": "No hay nadie por acá. Ni siquiera se oyen perros." },
+            { "speaker": "PRIMA", "text": "¿Sigues en camino? El mensaje que me llegó decía que las luces se vieron cerca." },
+            { "speaker": "CALLSIGN", "text": "Ya casi termino. Debe ser una coincidencia." }
+          ]
+        },
+        {
+          "id": "lep01_b3",
+          "headline": "ALGO SE MUEVE",
+          "at": { "fraction": 0.54 },
+          "unlocksCodex": "cdx_encargo",
+          "lines": [
+            { "speaker": "CALLSIGN", "text": "Hay una luz entre los árboles. No parece un auto." },
+            { "speaker": "PRIMA", "text": "¿Quieres que llame a alguien?" },
+            { "speaker": "CALLSIGN", "text": "No. Solo… quédate al teléfono." }
+          ]
+        },
+        {
+          "id": "lep01_b4",
+          "headline": "CONTACTO",
+          "at": { "fraction": 0.73 },
+          "unlocksCodex": "cdx_camino",
+          "lines": [
+            { "speaker": "CALLSIGN", "text": "¡Eso no es una persona! Está viniendo hacia mí." },
+            { "speaker": "PRIMA", "text": "¡Corre hacia la ruta iluminada! ¡No te detengas!" },
+            { "speaker": "CALLSIGN", "text": "Las bolsas… las voy a dejar. ¡Estoy corriendo!" }
+          ],
+          "chase": {
+            "seconds": 65,
+            "paceFactor": 1.15,
+            "pursuer": "SILUETA DESCONOCIDA",
+            "escaped": [
+              { "speaker": "PRIMA", "text": "Te oigo. Sigue hasta llegar a las casas." },
+              { "speaker": "CALLSIGN", "text": "Ya no veo la luz. Voy directo a casa." }
+            ],
+            "caught": [
+              { "speaker": "PRIMA", "text": "¡No pares! Busca un lugar iluminado y pide ayuda." }
+            ]
+          }
+        },
+        {
+          "id": "lep01_b5",
+          "headline": "DE VUELTA",
+          "at": { "fraction": 1.0 },
+          "lines": [
+            { "speaker": "CALLSIGN", "text": "Llegué. Dejé las compras en el camino." },
+            { "speaker": "TIA", "text": "Si estabas en peligro, hiciste bien en volver. Mañana hablamos con calma." },
+            { "speaker": "TIO", "text": "Seguro fue algún idiota buscando visitas para su canal." }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "lep02",
+      "order": 2,
+      "codename": "LAS HUELLAS",
+      "title": "Una broma de mal gusto",
+      "location": "Camino del Molino / Terreno familiar",
+      "objective": "Volver al lugar del encuentro con tu tío y tu prima, recuperar las compras y revisar las marcas.",
+      "brief": "Esa misma noche, tu tío y tu prima te acompañan a buscar las bolsas. Tu tío está convencido de que alguien te asustó por diversión y quiere encontrar a los responsables. Tu prima no está tan segura, pero no piensa dejarte ir sin compañía.",
+      "debrief": "Las compras estaban donde las dejaste. Las marcas junto al camino no encajan con ninguna explicación sencilla. Tu tío vuelve a casa decepcionado por no haber encontrado a los bromistas.",
+      "suggestedGoal": { "type": "time", "value": 2100 },
+      "codex": [
+        { "id": "cdx_tio", "title": "El tío", "category": "FAMILIA", "body": "Tiene pocas pulgas y una colección de anécdotas de conciertos y fiestas de juventud. Suele contar que nadie conseguía frenarlo, salvo su esposa." },
+        { "id": "cdx_huellas", "title": "Marcas en la tierra", "category": "EVIDENCIA", "body": "Las marcas aparecen cerca de las bolsas. No forman un rastro claro y no se parecen a pisadas que la familia reconozca." },
+        { "id": "cdx_tia_tio", "title": "La primera discusión", "category": "FAMILIA", "body": "El tío y la tía se conocieron siendo jóvenes y de carácter fuerte. Discutían a menudo; con el tiempo, la rivalidad dio paso a una confianza profunda." }
+      ],
+      "beats": [
+        {
+          "id": "lep02_b1",
+          "headline": "NADIE TE CREE",
+          "at": { "fraction": 0.0 },
+          "unlocksCodex": "cdx_tio",
+          "lines": [
+            { "speaker": "TIO", "text": "Vamos a encontrar al bromista. Cuando le ponga las manos encima, se le van a terminar las ganas." },
+            { "speaker": "PRIMA", "text": "Primero encontramos las compras. Después vemos qué pasó." },
+            { "speaker": "CALLSIGN", "text": "No era una broma. Vi algo." }
+          ]
+        },
+        {
+          "id": "lep02_b2",
+          "headline": "ANÉCDOTAS DE JUVENTUD",
+          "at": { "fraction": 0.24 },
+          "lines": [
+            { "speaker": "TIO", "text": "En los conciertos nadie me paraba. Bueno, casi nadie." },
+            { "speaker": "PRIMA", "text": "Ya sabemos quién sí podía." },
+            { "speaker": "TIO", "text": "Tu tía. La primera vez me dejó sin respuesta." }
+          ]
+        },
+        {
+          "id": "lep02_b3",
+          "headline": "LAS BOLSAS",
+          "at": { "fraction": 0.48 },
+          "unlocksCodex": "cdx_tia_tio",
+          "lines": [
+            { "speaker": "PRIMA", "text": "Ahí están. No parece que nadie las haya tocado." },
+            { "speaker": "CALLSIGN", "text": "Mira el suelo junto a la zanja." },
+            { "speaker": "TIO", "text": "Eso no lo hizo un youtuber. O no uno con mucho sentido común." }
+          ]
+        },
+        {
+          "id": "lep02_b4",
+          "headline": "MARCAS EXTRAÑAS",
+          "at": { "fraction": 0.69 },
+          "unlocksCodex": "cdx_huellas",
+          "lines": [
+            { "speaker": "PRIMA", "text": "No parecen huellas de zapatos. Tampoco van en una dirección normal." },
+            { "speaker": "TIO", "text": "Seguro que alguien las hizo para asustarte. Pero no pienso quedarme acá a averiguarlo." },
+            { "speaker": "CALLSIGN", "text": "Volvamos juntos." }
+          ]
+        },
+        {
+          "id": "lep02_b5",
+          "headline": "REGRESO A CASA",
+          "at": { "fraction": 1.0 },
+          "lines": [
+            { "speaker": "TIO", "text": "Qué noche desperdiciada. Si encuentro al gracioso, ya hablaremos." },
+            { "speaker": "PRIMA", "text": "Por lo menos recuperamos todo. Mañana revisamos las noticias." },
+            { "speaker": "CALLSIGN", "text": "Y si vuelvo a ver algo, esta vez no voy a esperar a que me crean." }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "lep03",
+      "order": 3,
+      "codename": "ABASTECIMIENTO",
+      "title": "La salida del supermercado",
+      "location": "Centro comercial / Barrio norte",
+      "objective": "Atravesar el caos y regresar a casa después de que el grupo se separe.",
+      "brief": "Pasaron varias semanas. Las desapariciones y los reportes de luces se multiplican; en foros encuentras relatos parecidos al tuyo. Las autoridades recomiendan salir en grupo de noche. Por prevención, tu tía propone comprar provisiones antes de que haya restricciones. Van tu tío, tu prima, otro familiar y tú. Al salir del supermercado, una revuelta desordena las calles.",
+      "debrief": "Regresaste a casa, pero el grupo quedó separado. La ciudad ya no parece estar reaccionando a rumores: la gente tiene miedo y las autoridades empiezan a perder el control.",
+      "suggestedGoal": { "type": "time", "value": 2400 },
+      "codex": [
+        { "id": "cdx_desapariciones", "title": "Informes de desapariciones", "category": "ALERTAS", "body": "Durante las últimas semanas, aumentan los reportes de personas que no regresan a casa. Las autoridades aconsejan permanecer en grupo y compartir rutas." },
+        { "id": "cdx_foros", "title": "Testimonios en línea", "category": "REGISTROS", "body": "Varias publicaciones describen luces, sonidos y encuentros difíciles de explicar. Algunas se contradicen; otras mencionan caminos vacíos y marcas en el suelo." },
+        { "id": "cdx_lista_tia", "title": "La lista preventiva", "category": "FAMILIA", "body": "La tía organizó la salida, la lista y el punto de encuentro. Para ella, prepararse con tiempo es mejor que improvisar cuando ya no hay opciones." }
+      ],
+      "beats": [
+        {
+          "id": "lep03_b1",
+          "headline": "SEMANAS DESPUÉS",
+          "at": { "fraction": 0.0 },
+          "unlocksCodex": "cdx_desapariciones",
+          "lines": [
+            { "speaker": "RADIO", "text": "Continúan las desapariciones. Se recomienda evitar salir a solas y mantenerse en contacto." },
+            { "speaker": "CALLSIGN", "text": "Encontré a más personas que cuentan algo parecido a lo mío." },
+            { "speaker": "TIA", "text": "Por eso vamos todos juntos. Compramos lo necesario y volvemos." }
+          ]
+        },
+        {
+          "id": "lep03_b2",
+          "headline": "ANTES DE QUE EMPEORE",
+          "at": { "fraction": 0.25 },
+          "unlocksCodex": "cdx_lista_tia",
+          "lines": [
+            { "speaker": "TIA", "text": "La lista está dividida. Nadie se aleja del grupo y nos reunimos en la salida principal." },
+            { "speaker": "TIO", "text": "Compramos rápido y nos vamos. No hace falta convertirlo en una expedición." },
+            { "speaker": "PRIMA", "text": "De acuerdo. Si alguien se pierde de vista, nos encontramos en la entrada." }
+          ]
+        },
+        {
+          "id": "lep03_b3",
+          "headline": "VOCES EN LOS PASILLOS",
+          "at": { "fraction": 0.49 },
+          "unlocksCodex": "cdx_foros",
+          "lines": [
+            { "speaker": "FAMILIAR", "text": "La gente está llevando más de lo que necesita. No se ve bien." },
+            { "speaker": "PRIMA", "text": "Es miedo. Nadie sabe qué está pasando." },
+            { "speaker": "CALLSIGN", "text": "Vi esta misma confusión en los relatos del foro." }
+          ]
+        },
+        {
+          "id": "lep03_b4",
+          "headline": "LA MULTITUD SE ROMPE",
+          "at": { "fraction": 0.68 },
+          "lines": [
+            { "speaker": "TIA", "text": "¡No se empujen! ¡Avancen hacia la salida!" },
+            { "speaker": "TIO", "text": "¡No veo a la prima! ¡Mantengan la calma!" },
+            { "speaker": "PRIMA", "text": "¡Estoy acá…! ¡No puedo llegar hasta ustedes!" },
+            { "speaker": "CALLSIGN", "text": "¡La multitud nos separó! Voy a buscar una calle despejada." }
+          ],
+          "chase": {
+            "seconds": 80,
+            "paceFactor": 1.15,
+            "pursuer": "MULTITUD DESCONTROLADA",
+            "escaped": [
+              { "speaker": "CALLSIGN", "text": "Ya salí de la avenida. Voy a casa por las calles laterales." },
+              { "speaker": "TIA", "text": "Llega primero. No vuelvas a meterte en la multitud." }
+            ],
+            "caught": [
+              { "speaker": "TIO", "text": "¡Busca un borde despejado y no te quedes atrapado en medio!" }
+            ]
+          }
+        },
+        {
+          "id": "lep03_b5",
+          "headline": "PUNTO DE ENCUENTRO",
+          "at": { "fraction": 1.0 },
+          "lines": [
+            { "speaker": "TIA", "text": "Estamos en casa. Aún no sabemos dónde está la prima." },
+            { "speaker": "CALLSIGN", "text": "Voy a salir a buscarla." },
+            { "speaker": "TIA", "text": "No sin nosotros. Esta vez nadie sale solo." }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "lep04",
+      "order": 4,
+      "codename": "NAVE HUEVO",
+      "title": "La llamada de la prima",
+      "location": "Barrio norte / Camino de regreso",
+      "objective": "Encontrar a tu prima y volver con la familia mientras las naves descienden.",
+      "brief": "La familia está reunida en casa, pero falta tu prima. Tu tía organiza una búsqueda a pie con tu tío y otro familiar. La tensión en las calles va en aumento. Si consiguen encontrarla, deberán regresar todos juntos.",
+      "debrief": "Encontraron a tu prima con golpes y raspones, pero en pie. La familia logró regresar a casa mientras las naves descendían y las calles se llenaban de peligro.",
+      "suggestedGoal": { "type": "time", "value": 2700 },
+      "codex": [
+        { "id": "cdx_llamada", "title": "La llamada", "category": "REGISTROS", "body": "La prima pudo dar una ubicación aproximada y algunas referencias del barrio. La llamada fue breve, pero bastó para organizar la búsqueda." },
+        { "id": "cdx_naves", "title": "Objetos con forma de huevo", "category": "AMENAZAS", "body": "Los objetos que aparecieron sobre la ciudad son enormes y tienen una silueta ovalada. No se comportan como aeronaves conocidas." },
+        { "id": "cdx_evacuacion", "title": "La ruta de la tía", "category": "FAMILIA", "body": "La tía mantiene al grupo unido, elige calles transitables y evita que nadie se adelante. Su prioridad es llevar a todos a casa." }
+      ],
+      "beats": [
+        {
+          "id": "lep04_b1",
+          "headline": "FALTA UNA PERSONA",
+          "at": { "fraction": 0.0 },
+          "lines": [
+            { "speaker": "TIO", "text": "No voy a quedarme sentado mientras la buscamos." },
+            { "speaker": "TIA", "text": "Vamos juntos. Nadie se separa y todos escuchan cuando dé una instrucción." },
+            { "speaker": "CALLSIGN", "text": "La vamos a encontrar." }
+          ]
+        },
+        {
+          "id": "lep04_b2",
+          "headline": "SEÑAL DE LA PRIMA",
+          "at": { "fraction": 0.31 },
+          "unlocksCodex": "cdx_llamada",
+          "lines": [
+            { "speaker": "PRIMA", "text": "Estoy cerca de una parada, junto a una calle con negocios cerrados. Me caí, pero puedo caminar." },
+            { "speaker": "TIA", "text": "Quédate donde estás, busca un lugar protegido y no cortes la llamada." },
+            { "speaker": "CALLSIGN", "text": "Ya vamos. No te muevas sola." }
+          ]
+        },
+        {
+          "id": "lep04_b3",
+          "headline": "REUNIDOS",
+          "at": { "fraction": 0.53 },
+          "lines": [
+            { "speaker": "PRIMA", "text": "Estoy bien. Solo me raspé y me golpeé al caer." },
+            { "speaker": "TIO", "text": "No vuelvas a asustarnos así. ¿Puedes caminar?" },
+            { "speaker": "PRIMA", "text": "Sí. Vamos a casa." }
+          ]
+        },
+        {
+          "id": "lep04_b4",
+          "headline": "SOMBRAS SOBRE LA CIUDAD",
+          "at": { "fraction": 0.69 },
+          "unlocksCodex": "cdx_naves",
+          "lines": [
+            { "speaker": "FAMILIAR", "text": "¡Miren arriba! Esas cosas están bajando." },
+            { "speaker": "CALLSIGN", "text": "Parecen huevos gigantes. ¿Qué son?" },
+            { "speaker": "TIA", "text": "No se queden mirando. Juntos, por esta calle y sin detenerse." }
+          ]
+        },
+        {
+          "id": "lep04_b5",
+          "headline": "EVACUACIÓN A PIE",
+          "at": { "fraction": 0.78 },
+          "unlocksCodex": "cdx_evacuacion",
+          "lines": [
+            { "speaker": "TIA", "text": "¡Ahora corran! No se separen y sigan mi voz." },
+            { "speaker": "TIO", "text": "¡Todos conmigo! ¡No miren atrás!" },
+            { "speaker": "PRIMA", "text": "Estoy bien. Sigan, puedo mantener el paso." }
+          ],
+          "chase": {
+            "seconds": 90,
+            "paceFactor": 1.15,
+            "pursuer": "ALIENS EN LA CALLE",
+            "escaped": [
+              { "speaker": "TIA", "text": "Sigan hasta la esquina. Ya tenemos distancia; no se separen." },
+              { "speaker": "CALLSIGN", "text": "Todos están conmigo. Vamos a casa." }
+            ],
+            "caught": [
+              { "speaker": "TIA", "text": "¡Mantén el paso! Busca el camino despejado y no dejes atrás al grupo." }
+            ]
+          }
+        },
+        {
+          "id": "lep04_b6",
+          "headline": "TODOS EN CASA",
+          "at": { "fraction": 1.0 },
+          "lines": [
+            { "speaker": "PRIMA", "text": "No puedo creer lo que vimos." },
+            { "speaker": "TIA", "text": "Cerramos todo y permanecemos juntos. Ya pensaremos el siguiente paso." },
+            { "speaker": "TIO", "text": "Por primera vez, ojalá haya sido una broma." }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "lep05",
+      "order": 5,
+      "codename": "BAJO TIERRA",
+      "title": "La última entrada",
+      "location": "Acceso a trenes subterráneos",
+      "objective": "Llegar al refugio subterráneo con la familia durante la evacuación.",
+      "brief": "El estado de sitio ordena a la población dirigirse a los accesos del tren subterráneo. La ciudad está en pánico y las calles están desbordadas. La familia se dirige a pie a la entrada más cercana, donde los soldados intentan organizar la evacuación.",
+      "debrief": "La entrada quedó sellada y el ruido del exterior se apagó. Más tarde, cuando ya no hubo gritos ni explosiones, tu tía habló ante los sobrevivientes. Su llamado a prepararse encontró apoyo, aunque no convenció a todos.",
+      "epilogue": "Bajo tierra, entre desconocidos y con el futuro en duda, la familia empieza a organizarse. El dolor no desaparece, pero la supervivencia exige aprender, cooperar y recordar a quienes no llegaron.",
+      "suggestedGoal": { "type": "time", "value": 2700 },
+      "codex": [
+        { "id": "cdx_estado_sitio", "title": "Orden de evacuación", "category": "ALERTAS", "body": "Las autoridades ordenaron dirigirse a los accesos subterráneos. La información llega fragmentada y la multitud supera la capacidad de organización." },
+        { "id": "cdx_sellado", "title": "Entrada sellada", "category": "REGISTROS", "body": "Los soldados que quedaron en el acceso lo sellaron para impedir que la amenaza avanzara. La decisión dejó a quienes estaban abajo sin una salida inmediata." },
+        { "id": "cdx_discurso", "title": "La voz de la tía", "category": "FAMILIA", "body": "Horas después, cuando cesaron los ruidos del exterior, la tía habló de los caídos, de resistir y de prepararse. Hubo aplausos, dudas y desacuerdo." }
+      ],
+      "beats": [
+        {
+          "id": "lep05_b1",
+          "headline": "ESTADO DE SITIO",
+          "at": { "fraction": 0.0 },
+          "unlocksCodex": "cdx_estado_sitio",
+          "lines": [
+            { "speaker": "RADIO", "text": "Se ordena a la población dirigirse a los accesos subterráneos. Mantengan la calma y sigan las indicaciones." },
+            { "speaker": "TIA", "text": "Nos movemos juntos. Nadie se adelanta y nadie se queda atrás." },
+            { "speaker": "PRIMA", "text": "No sueltes mi mano en la multitud." }
+          ]
+        },
+        {
+          "id": "lep05_b2",
+          "headline": "LA MULTITUD",
+          "at": { "fraction": 0.27 },
+          "lines": [
+            { "speaker": "TIO", "text": "No empujen. Si nos caemos, no vamos a poder levantarnos." },
+            { "speaker": "FAMILIAR", "text": "Hay demasiada gente en la entrada." },
+            { "speaker": "TIA", "text": "Mantengan el grupo unido. Avanzamos cuando haya espacio." }
+          ]
+        },
+        {
+          "id": "lep05_b3",
+          "headline": "RUIDO EN LA ENTRADA",
+          "at": { "fraction": 0.49 },
+          "lines": [
+            { "speaker": "RADIO", "text": "¡Aléjense de la entrada! ¡Personal militar, mantengan la línea!" },
+            { "speaker": "CALLSIGN", "text": "¡Están acá! ¡Todo el mundo está corriendo!" },
+            { "speaker": "TIA", "text": "¡Al subterráneo, ahora! ¡No se detengan!" }
+          ],
+          "chase": {
+            "seconds": 95,
+            "paceFactor": 1.15,
+            "pursuer": "AVANCE ALIENÍGENA",
+            "escaped": [
+              { "speaker": "TIO", "text": "¡Sigan bajando! ¡No se detengan en el acceso!" },
+              { "speaker": "TIA", "text": "¡Llegamos juntos! ¡Continúen hacia el fondo!" }
+            ],
+            "caught": [
+              { "speaker": "PRIMA", "text": "¡Sigue hacia las escaleras! ¡No te quedes en la entrada!" }
+            ]
+          }
+        },
+        {
+          "id": "lep05_b4",
+          "headline": "EL ÚLTIMO TRAMO",
+          "at": { "fraction": 0.7 },
+          "lines": [
+            { "speaker": "CALLSIGN", "text": "¡Prima, ven conmigo!" },
+            { "speaker": "PRIMA", "text": "¡Estoy muy atrás! No puedo pasar entre todos." },
+            { "speaker": "TIA", "text": "¡Sigan avanzando! ¡No dejen que el acceso se cierre sobre ustedes!" },
+            { "speaker": "PRIMA", "text": "¡No se detengan por mí! ¡Sigan!" }
+          ]
+        },
+        {
+          "id": "lep05_b5",
+          "headline": "SELLAR EL ACCESO",
+          "at": { "fraction": 0.83 },
+          "lines": [
+            { "speaker": "RADIO", "text": "¡Personal militar, retirarse del acceso! ¡Procedan a sellarlo!" },
+            { "speaker": "CALLSIGN", "text": "¡No! ¡La prima todavía está afuera!" },
+            { "speaker": "TIO", "text": "¡Nos están sacando! ¡No podemos volver!" },
+            { "speaker": "TIA", "text": "¡Mantengan la entrada libre! ¡Ahora!" }
+          ]
+        },
+        {
+          "id": "lep05_b6",
+          "headline": "SILENCIO",
+          "at": { "fraction": 1.0 },
+          "unlocksCodex": "cdx_sellado",
+          "lines": [
+            { "speaker": "CALLSIGN", "text": "Ya no se oye nada." },
+            { "speaker": "TIO", "text": "No sé qué decir." },
+            { "speaker": "TIA", "text": "Por ahora, nos quedamos juntos. Cuando podamos hablar, recordaremos a quienes faltan." }
+          ]
+        },
+        {
+          "id": "lep05_b7",
+          "headline": "HORAS DESPUÉS",
+          "at": { "seconds": 360 },
+          "unlocksCodex": "cdx_discurso",
+          "lines": [
+            { "speaker": "TIA", "text": "No podemos borrar lo ocurrido ni devolver a quienes perdimos. Podemos elegir qué hacemos ahora." },
+            { "speaker": "TIA", "text": "Honremos a los caídos cuidándonos y preparándonos. Si queremos resistir, tendremos que aprender a hacerlo juntos." },
+            { "speaker": "FAMILIAR", "text": "Algunos aplauden. Otros siguen mirando al suelo." },
+            { "speaker": "TIO", "text": "No todos están de acuerdo. Pero nadie acá puede hacerlo solo." }
+          ]
+        }
+      ]
+    }
+  ]
+}
